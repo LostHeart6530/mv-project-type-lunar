@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --font-jp-serif: "Noto Serif SC", "Yu Mincho", "MS PMincho", "SimSun", Georgia, serif;
+  --font-zh-serif: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --font-en-editorial: "Garamond", "Georgia", "DejaVu Serif", serif;
+  --font-en-mono: "Consolas", "Courier New", monospace;
+}

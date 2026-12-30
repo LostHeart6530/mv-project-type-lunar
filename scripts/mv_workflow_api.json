@@ -1,0 +1,314 @@
+{
+  "1": {
+    "inputs": {
+      "model_folder": "MOSS-Image-Heal",
+      "dit_file": "(from folder)",
+      "text_encoder_file": "(from folder)",
+      "vae_file": "(from folder)",
+      "mode": "min_memory",
+      "tier": "reference",
+      "attention": "default"
+    },
+    "class_type": "MossImageCppModelLoader",
+    "_meta": {
+      "title": "MOSS-Image Model Loader"
+    },
+    "is_changed": [
+      [
+        [
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\tokenizer\\chat_template.jinja",
+            1794138208813300800,
+            7756
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\tokenizer\\tokenizer.json",
+            1794138216410293900,
+            19989325
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\tokenizer\\tokenizer_config.json",
+            1794138218078029300,
+            1123
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\transformer\\config.json",
+            1794280724520716300,
+            239
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\transformer\\diffusion_pytorch_model-00001-of-00003.safetensors",
+            1794281269576355400,
+            4991977984
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\transformer\\diffusion_pytorch_model-00002-of-00003.safetensors",
+            1794281819445525200,
+            4983136984
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\transformer\\diffusion_pytorch_model-00003-of-00003.safetensors",
+            1794281900365799100,
+            189549152
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\transformer\\diffusion_pytorch_model.safetensors.index.json",
+            1794281902991407100,
+            40297
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\text_encoder\\config.json",
+            1794137812992877200,
+            2813
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\text_encoder\\model-00001-of-00004.safetensors",
+            1794166925284640000,
+            4973910744
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\text_encoder\\model-00002-of-00004.safetensors",
+            1794168415228093500,
+            4988364288
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\text_encoder\\model-00003-of-00004.safetensors",
+            1794196907622070800,
+            4954202112
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\text_encoder\\model-00004-of-00004.safetensors",
+            1794197313595141300,
+            1869001848
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\text_encoder\\model.safetensors.index.json",
+            1794197321689598000,
+            64641
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\vae\\config.json",
+            1794137812451781500,
+            838
+          ],
+          [
+            "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\moss_image\\MOSS-Image-Heal\\vae\\diffusion_pytorch_model.safetensors",
+            1794137829311340500,
+            249521372
+          ]
+        ],
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "2": {
+    "inputs": {
+      "prompt": [
+        "6",
+        0
+      ],
+      "negative_prompt": "worst quality, bad anatomy, watermark, jpeg artifact",
+      "width": 1920,
+      "height": 1088,
+      "steps": 8,
+      "cfg": 1.0,
+      "seed": 469807435938684,
+      "sampler": "euler",
+      "scheduler": "moss",
+      "shift": 5.0,
+      "denoise_strength": 0.91,
+      "resize": "crop",
+      "uncond_skip_layers": "22",
+      "slg_layers": "",
+      "slg_scale": 0.0,
+      "slg_start": 0.0,
+      "slg_stop": 1.0,
+      "max_sequence_length": 4096,
+      "flow_multiplier": 1.0,
+      "noise_layout": "official",
+      "noise_source": "philox",
+      "eta": 1.0,
+      "s_noise": 1.0,
+      "hires_width": 0,
+      "hires_height": 0,
+      "hires_strength": 0.3,
+      "hires_steps": 0,
+      "cfg_truncation": 1.0,
+      "step_cache": "off",
+      "step_cache_threshold": 0.0,
+      "preview": true,
+      "after_run": "keep",
+      "free_comfy_vram": true,
+      "lora_placement": "default",
+      "moss_model": [
+        "31",
+        0
+      ]
+    },
+    "class_type": "MossImageCppGenerate",
+    "_meta": {
+      "title": "MOSS-Image Generate"
+    }
+  },
+  "3": {
+    "inputs": {
+      "filename_prefix": "ResultMoss",
+      "images": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "保存图像",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.0"
+    }
+  },
+  "4": {
+    "inputs": {
+      "lora_name": "m2_ashima-lycoris-260.safetensors",
+      "strength": 0.6,
+      "moss_model": [
+        "32",
+        0
+      ]
+    },
+    "class_type": "MossImageCppLoRA",
+    "_meta": {
+      "title": "MOSS-Image LoRA"
+    },
+    "is_changed": [
+      [
+        "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\loras\\m2_ashima-lycoris-260.safetensors",
+        1794893899465150400,
+        297355184
+      ]
+    ]
+  },
+  "6": {
+    "inputs": {
+      "value": "An atmospheric wide cinematic anime film still along the shadowed dark-wood veranda of a secluded Japanese estate overlooking a nocturnal bamboo forest. Towering silhouettes of slender bamboo stalks frame the edge of the wooden corridor, and beyond them hangs a colossal, low blood-crimson full moon glowing through thin streaks of midnight cloud on the viewer's right, casting a dramatic red rim light across the dark wooden floorboards and corridor pillars. Standing in the left foreground framed from the knees up, Reisen Udongein Inaba from Touhou Project—a slender teenage girl with waist-length straight pale lavender-purple hair, long upright pale-lavender rabbit ears, fair skin, and luminous crimson-red eyes—turns abruptly back over her shoulder to lock eyes with the viewer. She wears an ivory pleated high-collar chiffon blouse tied with a long crimson satin ribbon at her throat, a fitted midnight-navy velvet corset bodice with fine silver crescent embroidery, an asymmetrical layered sheer ivory and midnight-navy tulle skirt, sheer flared ivory sleeves with silver filigree cuffs, and white sheer thigh-high stockings. Behind her shoulders, a pair of slender pale silver-white feathered wings opens halfway against the night breeze, its feather tips catching the blood-red moonlight. A sudden gust sweeps her long lavender hair, crimson ribbon tails, and translucent skirt outward across the corridor while drifting silver-white feathers tipped with crimson and glowing red spider-lily petals cut through the dark foreground air. Clear luminous crimson sky behind her head separates her silhouette sharply from the surrounding obsidian shadows."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "字符串（多行）",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.0"
+    }
+  },
+  "7": {
+    "inputs": {
+      "lora_name": "m3_reina-lycoris-260.safetensors",
+      "strength": 0.6,
+      "moss_model": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "MossImageCppLoRA",
+    "_meta": {
+      "title": "MOSS-Image LoRA"
+    },
+    "is_changed": [
+      [
+        "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\loras\\m3_reina-lycoris-260.safetensors",
+        1795061751161814600,
+        297355184
+      ]
+    ]
+  },
+  "8": {
+    "inputs": {
+      "lora_name": "m2_mys1-220.safetensors",
+      "strength": 0.4,
+      "moss_model": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "MossImageCppLoRA",
+    "_meta": {
+      "title": "MOSS-Image LoRA"
+    }
+  },
+  "15": {
+    "inputs": {
+      "lora_name": "lora.safetensors",
+      "strength": 1.0,
+      "moss_model": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "MossImageCppLoRA",
+    "_meta": {
+      "title": "MOSS-Image LoRA"
+    },
+    "is_changed": [
+      [
+        "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\loras\\lora.safetensors",
+        1794449449041989500,
+        1189176800
+      ]
+    ]
+  },
+  "30": {
+    "inputs": {
+      "lora_name": "m3_dizi-lycoris.safetensors",
+      "strength": 0.5,
+      "moss_model": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "MossImageCppLoRA",
+    "_meta": {
+      "title": "MOSS-Image LoRA"
+    },
+    "is_changed": [
+      [
+        "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\loras\\m3_dizi-lycoris.safetensors",
+        1795059463991896200,
+        297355184
+      ]
+    ]
+  },
+  "31": {
+    "inputs": {
+      "lora_name": "m2_kid-lycoris (1).safetensors",
+      "strength": 0.4,
+      "moss_model": [
+        "30",
+        0
+      ]
+    },
+    "class_type": "MossImageCppLoRA",
+    "_meta": {
+      "title": "MOSS-Image LoRA"
+    }
+  },
+  "32": {
+    "inputs": {
+      "lora_name": "m_konya.safetensors",
+      "strength": 0.6,
+      "moss_model": [
+        "15",
+        0
+      ]
+    },
+    "class_type": "MossImageCppLoRA",
+    "_meta": {
+      "title": "MOSS-Image LoRA"
+    },
+    "is_changed": [
+      [
+        "D:\\ComfyUI-aki-v3\\ComfyUI\\models\\loras\\m_konya.safetensors",
+        1795359912312467000,
+        77900720
+      ]
+    ]
+  }
+}

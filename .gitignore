@@ -1,0 +1,43 @@
+# Personal notes & blog draft (keep locally, do not publish to GitHub)
+BLOG_RUTSUKI.md
+MASTER_REDRAW_LIST.md
+
+# Generated & staged artwork images + MOSS generation metadata JSONs
+assets/images/
+remotion/public/images/
+*.png
+*.webp
+*.jpg
+*.jpeg
+*.gif
+scripts/ref_style_*.json
+
+# Rendered video outputs & previews
+out/
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Copyrighted source audio & raw LRC (place locally to render)
+assets/audio/
+remotion/public/audio/
+
+# Node / Remotion
+node_modules/
+remotion/node_modules/
+remotion/.remotion/
+remotion/build/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

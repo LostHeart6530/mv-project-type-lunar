@@ -1,0 +1,691 @@
+{
+  "fps": 60,
+  "all": [
+    {
+      "index": 0,
+      "startSec": 1.95,
+      "endSec": 7.69,
+      "startFrame": 117,
+      "endFrame": 461,
+      "ja": "かごめかごめ籠の中の鳥は",
+      "zh": "笼中鸟啊笼中鸟，囚于樊笼的孤鸟"
+    },
+    {
+      "index": 1,
+      "startSec": 8.21,
+      "endSec": 10.89,
+      "startFrame": 493,
+      "endFrame": 653,
+      "ja": "いついつ出やる",
+      "zh": "究竟何时方能振翅而出"
+    },
+    {
+      "index": 2,
+      "startSec": 11.46,
+      "endSec": 14.21,
+      "startFrame": 688,
+      "endFrame": 853,
+      "ja": "後ろの正面だあれ",
+      "zh": "此刻站在你身后的究竟是谁"
+    },
+    {
+      "index": 3,
+      "startSec": 14.72,
+      "endSec": 20.62,
+      "startFrame": 883,
+      "endFrame": 1237,
+      "ja": "かごめかごめ籠の中の鳥は",
+      "zh": "笼中鸟啊笼中鸟，囚于樊笼的孤鸟"
+    },
+    {
+      "index": 4,
+      "startSec": 21.25,
+      "endSec": 23.92,
+      "startFrame": 1275,
+      "endFrame": 1435,
+      "ja": "いついつ出やる",
+      "zh": "究竟何时方能振翅而出"
+    },
+    {
+      "index": 5,
+      "startSec": 24.45,
+      "endSec": 27.13,
+      "startFrame": 1467,
+      "endFrame": 1628,
+      "ja": "後ろの正面だあれ",
+      "zh": "此刻站在你身后的究竟是谁"
+    },
+    {
+      "index": 6,
+      "startSec": 40.49,
+      "endSec": 42.36,
+      "startFrame": 2429,
+      "endFrame": 2542,
+      "ja": "壊れてく",
+      "zh": ""
+    },
+    {
+      "index": 7,
+      "startSec": 47.4,
+      "endSec": 48.97,
+      "startFrame": 2844,
+      "endFrame": 2938,
+      "ja": "怯えてた",
+      "zh": ""
+    },
+    {
+      "index": 8,
+      "startSec": 53.53,
+      "endSec": 57.29,
+      "startFrame": 3212,
+      "endFrame": 3437,
+      "ja": "壊れていく夢から",
+      "zh": ""
+    },
+    {
+      "index": 9,
+      "startSec": 57.8,
+      "endSec": 59.79,
+      "startFrame": 3468,
+      "endFrame": 3587,
+      "ja": "虚ろなこの世界",
+      "zh": ""
+    },
+    {
+      "index": 10,
+      "startSec": 60.31,
+      "endSec": 63.42,
+      "startFrame": 3619,
+      "endFrame": 3805,
+      "ja": "遠く離れた星々",
+      "zh": ""
+    },
+    {
+      "index": 11,
+      "startSec": 64.21,
+      "endSec": 67.04,
+      "startFrame": 3853,
+      "endFrame": 4022,
+      "ja": "光を隠して",
+      "zh": ""
+    },
+    {
+      "index": 12,
+      "startSec": 67.74,
+      "endSec": 70.07,
+      "startFrame": 4064,
+      "endFrame": 4204,
+      "ja": "見上げた赤い月",
+      "zh": ""
+    },
+    {
+      "index": 13,
+      "startSec": 70.62,
+      "endSec": 73.04,
+      "startFrame": 4237,
+      "endFrame": 4382,
+      "ja": "狂わせた記憶に",
+      "zh": ""
+    },
+    {
+      "index": 14,
+      "startSec": 73.04,
+      "endSec": 77.15,
+      "startFrame": 4382,
+      "endFrame": 4629,
+      "ja": "やがて朱色の瞳が",
+      "zh": ""
+    },
+    {
+      "index": 15,
+      "startSec": 77.15,
+      "endSec": 78.52,
+      "startFrame": 4629,
+      "endFrame": 4711,
+      "ja": "歌い出す",
+      "zh": ""
+    },
+    {
+      "index": 16,
+      "startSec": 79.85,
+      "endSec": 82.2,
+      "startFrame": 4791,
+      "endFrame": 4932,
+      "ja": "かごめかごめ",
+      "zh": ""
+    },
+    {
+      "index": 17,
+      "startSec": 82.77,
+      "endSec": 85.37,
+      "startFrame": 4966,
+      "endFrame": 5122,
+      "ja": "籠の中の鳥は",
+      "zh": ""
+    },
+    {
+      "index": 18,
+      "startSec": 86.02,
+      "endSec": 88.72,
+      "startFrame": 5161,
+      "endFrame": 5323,
+      "ja": "いついつ出やる",
+      "zh": "究竟何时方能振翅而出"
+    },
+    {
+      "index": 19,
+      "startSec": 89.26,
+      "endSec": 92.08,
+      "startFrame": 5356,
+      "endFrame": 5525,
+      "ja": "後ろの正面だあれ",
+      "zh": "此刻站在你身后的究竟是谁"
+    },
+    {
+      "index": 20,
+      "startSec": 92.67,
+      "endSec": 96.62,
+      "startFrame": 5560,
+      "endFrame": 5797,
+      "ja": "聞こえてきた声へと",
+      "zh": ""
+    },
+    {
+      "index": 21,
+      "startSec": 96.62,
+      "endSec": 99.09,
+      "startFrame": 5797,
+      "endFrame": 5945,
+      "ja": "歪なその景色",
+      "zh": ""
+    },
+    {
+      "index": 22,
+      "startSec": 99.09,
+      "endSec": 103.02,
+      "startFrame": 5945,
+      "endFrame": 6181,
+      "ja": "ゆらり揺らめく姿が",
+      "zh": ""
+    },
+    {
+      "index": 23,
+      "startSec": 103.02,
+      "endSec": 104.97,
+      "startFrame": 6181,
+      "endFrame": 6298,
+      "ja": "私を呼ぶ",
+      "zh": ""
+    },
+    {
+      "index": 24,
+      "startSec": 105.51,
+      "endSec": 109.52,
+      "startFrame": 6331,
+      "endFrame": 6571,
+      "ja": "数えきれない願いを",
+      "zh": ""
+    },
+    {
+      "index": 25,
+      "startSec": 109.52,
+      "endSec": 112.06,
+      "startFrame": 6571,
+      "endFrame": 6724,
+      "ja": "叶えるその日まで",
+      "zh": ""
+    },
+    {
+      "index": 26,
+      "startSec": 112.06,
+      "endSec": 115.79,
+      "startFrame": 6724,
+      "endFrame": 6947,
+      "ja": "共に歩んできたのは",
+      "zh": ""
+    },
+    {
+      "index": 27,
+      "startSec": 116.59,
+      "endSec": 118.42,
+      "startFrame": 6995,
+      "endFrame": 7105,
+      "ja": "あなたなのか",
+      "zh": ""
+    },
+    {
+      "index": 28,
+      "startSec": 118.42,
+      "endSec": 121.75,
+      "startFrame": 7105,
+      "endFrame": 7305,
+      "ja": "冷たい風の中で",
+      "zh": ""
+    },
+    {
+      "index": 29,
+      "startSec": 121.75,
+      "endSec": 125.0,
+      "startFrame": 7305,
+      "endFrame": 7500,
+      "ja": "孤独を海に沈めてく",
+      "zh": ""
+    },
+    {
+      "index": 30,
+      "startSec": 125.0,
+      "endSec": 128.18,
+      "startFrame": 7500,
+      "endFrame": 7691,
+      "ja": "追い続けた思いを",
+      "zh": ""
+    },
+    {
+      "index": 31,
+      "startSec": 128.18,
+      "endSec": 130.33,
+      "startFrame": 7691,
+      "endFrame": 7820,
+      "ja": "負けない力に",
+      "zh": ""
+    },
+    {
+      "index": 32,
+      "startSec": 131.49,
+      "endSec": 134.68,
+      "startFrame": 7889,
+      "endFrame": 8081,
+      "ja": "暗闇を乗り越えて",
+      "zh": ""
+    },
+    {
+      "index": 33,
+      "startSec": 134.68,
+      "endSec": 137.39,
+      "startFrame": 8081,
+      "endFrame": 8243,
+      "ja": "永遠の愛を求める",
+      "zh": ""
+    },
+    {
+      "index": 34,
+      "startSec": 137.93,
+      "endSec": 141.03,
+      "startFrame": 8276,
+      "endFrame": 8462,
+      "ja": "私だけの歌声",
+      "zh": ""
+    },
+    {
+      "index": 35,
+      "startSec": 141.03,
+      "endSec": 144.09,
+      "startFrame": 8462,
+      "endFrame": 8645,
+      "ja": "大空を響き渡れ",
+      "zh": ""
+    },
+    {
+      "index": 36,
+      "startSec": 157.3,
+      "endSec": 161.41,
+      "startFrame": 9438,
+      "endFrame": 9685,
+      "ja": "怯えていた過去から",
+      "zh": ""
+    },
+    {
+      "index": 37,
+      "startSec": 161.41,
+      "endSec": 163.24,
+      "startFrame": 9685,
+      "endFrame": 9794,
+      "ja": "後悔の淵へと",
+      "zh": ""
+    },
+    {
+      "index": 38,
+      "startSec": 163.89,
+      "endSec": 167.92,
+      "startFrame": 9833,
+      "endFrame": 10075,
+      "ja": "逃げ込んで隠れたことを",
+      "zh": ""
+    },
+    {
+      "index": 39,
+      "startSec": 167.92,
+      "endSec": 170.63,
+      "startFrame": 10075,
+      "endFrame": 10238,
+      "ja": "悔やんでいたよ",
+      "zh": ""
+    },
+    {
+      "index": 40,
+      "startSec": 170.63,
+      "endSec": 174.37,
+      "startFrame": 10238,
+      "endFrame": 10462,
+      "ja": "生きている現在こそ",
+      "zh": ""
+    },
+    {
+      "index": 41,
+      "startSec": 174.37,
+      "endSec": 176.82,
+      "startFrame": 10462,
+      "endFrame": 10609,
+      "ja": "戦う時になる",
+      "zh": ""
+    },
+    {
+      "index": 42,
+      "startSec": 176.82,
+      "endSec": 180.81,
+      "startFrame": 10609,
+      "endFrame": 10849,
+      "ja": "共に歩もう愛おしい",
+      "zh": ""
+    },
+    {
+      "index": 43,
+      "startSec": 181.61,
+      "endSec": 182.98,
+      "startFrame": 10897,
+      "endFrame": 10979,
+      "ja": "あなたとなら",
+      "zh": ""
+    },
+    {
+      "index": 44,
+      "startSec": 183.59,
+      "endSec": 186.61,
+      "startFrame": 11015,
+      "endFrame": 11197,
+      "ja": "叢雲を飛び越えて",
+      "zh": ""
+    },
+    {
+      "index": 45,
+      "startSec": 186.61,
+      "endSec": 189.83,
+      "startFrame": 11197,
+      "endFrame": 11390,
+      "ja": "優しさを手に握りしめ",
+      "zh": ""
+    },
+    {
+      "index": 46,
+      "startSec": 189.83,
+      "endSec": 193.02,
+      "startFrame": 11390,
+      "endFrame": 11581,
+      "ja": "色鮮やかに咲かせ",
+      "zh": ""
+    },
+    {
+      "index": 47,
+      "startSec": 193.02,
+      "endSec": 194.93,
+      "startFrame": 11581,
+      "endFrame": 11696,
+      "ja": "幸せの花を",
+      "zh": ""
+    },
+    {
+      "index": 48,
+      "startSec": 196.31,
+      "endSec": 199.51,
+      "startFrame": 11779,
+      "endFrame": 11971,
+      "ja": "凍てついた雨を抜け",
+      "zh": ""
+    },
+    {
+      "index": 49,
+      "startSec": 199.51,
+      "endSec": 202.92,
+      "startFrame": 11971,
+      "endFrame": 12175,
+      "ja": "まっすぐ前に突き進め",
+      "zh": ""
+    },
+    {
+      "index": 50,
+      "startSec": 202.92,
+      "endSec": 206.05,
+      "startFrame": 12175,
+      "endFrame": 12363,
+      "ja": "悲しみと憂いさえ",
+      "zh": ""
+    },
+    {
+      "index": 51,
+      "startSec": 206.05,
+      "endSec": 209.03,
+      "startFrame": 12363,
+      "endFrame": 12542,
+      "ja": "すべてを振り払ってゆけ",
+      "zh": ""
+    },
+    {
+      "index": 52,
+      "startSec": 248.44,
+      "endSec": 251.32,
+      "startFrame": 14906,
+      "endFrame": 15079,
+      "ja": "冷たい風の中で",
+      "zh": ""
+    },
+    {
+      "index": 53,
+      "startSec": 251.32,
+      "endSec": 254.19,
+      "startFrame": 15079,
+      "endFrame": 15251,
+      "ja": "孤独を海に沈めてく",
+      "zh": ""
+    },
+    {
+      "index": 54,
+      "startSec": 254.74,
+      "endSec": 257.86,
+      "startFrame": 15284,
+      "endFrame": 15472,
+      "ja": "追い続けた思いを",
+      "zh": ""
+    },
+    {
+      "index": 55,
+      "startSec": 257.86,
+      "endSec": 259.82,
+      "startFrame": 15472,
+      "endFrame": 15589,
+      "ja": "負けない力に",
+      "zh": ""
+    },
+    {
+      "index": 56,
+      "startSec": 261.47,
+      "endSec": 264.51,
+      "startFrame": 15688,
+      "endFrame": 15871,
+      "ja": "暗闇を乗り越えて",
+      "zh": ""
+    },
+    {
+      "index": 57,
+      "startSec": 264.51,
+      "endSec": 267.65,
+      "startFrame": 15871,
+      "endFrame": 16059,
+      "ja": "永遠の愛を求める",
+      "zh": ""
+    },
+    {
+      "index": 58,
+      "startSec": 267.65,
+      "endSec": 270.75,
+      "startFrame": 16059,
+      "endFrame": 16245,
+      "ja": "私だけの歌声",
+      "zh": ""
+    },
+    {
+      "index": 59,
+      "startSec": 270.75,
+      "endSec": 274.1,
+      "startFrame": 16245,
+      "endFrame": 16446,
+      "ja": "大空を響き渡れ",
+      "zh": ""
+    },
+    {
+      "index": 60,
+      "startSec": 274.1,
+      "endSec": 277.34,
+      "startFrame": 16446,
+      "endFrame": 16640,
+      "ja": "叢雲を飛び越えて",
+      "zh": ""
+    },
+    {
+      "index": 61,
+      "startSec": 277.34,
+      "endSec": 280.64,
+      "startFrame": 16640,
+      "endFrame": 16838,
+      "ja": "優しさを手に握りしめ",
+      "zh": ""
+    },
+    {
+      "index": 62,
+      "startSec": 280.64,
+      "endSec": 283.81,
+      "startFrame": 16838,
+      "endFrame": 17029,
+      "ja": "色鮮やかに咲かせ",
+      "zh": ""
+    },
+    {
+      "index": 63,
+      "startSec": 283.81,
+      "endSec": 287.14,
+      "startFrame": 17029,
+      "endFrame": 17228,
+      "ja": "幸せの花を咲かせ",
+      "zh": ""
+    },
+    {
+      "index": 64,
+      "startSec": 287.14,
+      "endSec": 290.26,
+      "startFrame": 17228,
+      "endFrame": 17416,
+      "ja": "凍てついた雨を抜け",
+      "zh": ""
+    },
+    {
+      "index": 65,
+      "startSec": 290.26,
+      "endSec": 293.05,
+      "startFrame": 17416,
+      "endFrame": 17583,
+      "ja": "まっすぐ前に突き進め",
+      "zh": ""
+    },
+    {
+      "index": 66,
+      "startSec": 293.61,
+      "endSec": 296.72,
+      "startFrame": 17617,
+      "endFrame": 17803,
+      "ja": "悲しみと憂いさえ",
+      "zh": ""
+    },
+    {
+      "index": 67,
+      "startSec": 296.72,
+      "endSec": 299.74,
+      "startFrame": 17803,
+      "endFrame": 17984,
+      "ja": "すべてを振り払ってゆけ",
+      "zh": ""
+    },
+    {
+      "index": 68,
+      "startSec": 314.04,
+      "endSec": 316.06,
+      "startFrame": 18842,
+      "endFrame": 18964,
+      "ja": "「かごめかごめ」",
+      "zh": ""
+    },
+    {
+      "index": 69,
+      "startSec": 319.85,
+      "endSec": 322.51,
+      "startFrame": 19191,
+      "endFrame": 19351,
+      "ja": "「かごめかごめ」",
+      "zh": ""
+    }
+  ],
+  "act1": [
+    {
+      "index": 0,
+      "startSec": 1.95,
+      "endSec": 7.69,
+      "startFrame": 117,
+      "endFrame": 461,
+      "ja": "かごめかごめ籠の中の鳥は",
+      "zh": "笼中鸟啊笼中鸟，囚于樊笼的孤鸟"
+    },
+    {
+      "index": 1,
+      "startSec": 8.21,
+      "endSec": 10.89,
+      "startFrame": 493,
+      "endFrame": 653,
+      "ja": "いついつ出やる",
+      "zh": "究竟何时方能振翅而出"
+    },
+    {
+      "index": 2,
+      "startSec": 11.46,
+      "endSec": 14.21,
+      "startFrame": 688,
+      "endFrame": 853,
+      "ja": "後ろの正面だあれ",
+      "zh": "此刻站在你身后的究竟是谁"
+    },
+    {
+      "index": 3,
+      "startSec": 14.72,
+      "endSec": 20.62,
+      "startFrame": 883,
+      "endFrame": 1237,
+      "ja": "かごめかごめ籠の中の鳥は",
+      "zh": "笼中鸟啊笼中鸟，囚于樊笼的孤鸟"
+    },
+    {
+      "index": 4,
+      "startSec": 21.25,
+      "endSec": 23.92,
+      "startFrame": 1275,
+      "endFrame": 1435,
+      "ja": "いついつ出やる",
+      "zh": "究竟何时方能振翅而出"
+    },
+    {
+      "index": 5,
+      "startSec": 24.45,
+      "endSec": 27.13,
+      "startFrame": 1467,
+      "endFrame": 1628,
+      "ja": "後ろの正面だあれ",
+      "zh": "此刻站在你身后的究竟是谁"
+    }
+  ]
+}
