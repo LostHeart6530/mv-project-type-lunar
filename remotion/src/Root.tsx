@@ -12,6 +12,13 @@ import {
   TypeLunarFull,
   TypeLunarPreview30,
 } from "./TypeLunarFull";
+import {
+  BilibiliCoverA,
+  BilibiliCoverB,
+  BilibiliCoverB16x9,
+  BilibiliCoverB4x3,
+  BilibiliCoverC,
+} from "./components/BilibiliCovers";
 import "./styles.css";
 
 export const RemotionRoot: React.FC = () => {
@@ -79,6 +86,46 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={PREVIEW_30FPS_DURATION_FRAMES}
         fps={30}
         width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CoverA"
+        component={BilibiliCoverA}
+        durationInFrames={1}
+        fps={60}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CoverB"
+        component={BilibiliCoverB}
+        durationInFrames={1}
+        fps={60}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CoverC"
+        component={BilibiliCoverC}
+        durationInFrames={1}
+        fps={60}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CoverB16x9"
+        component={BilibiliCoverB16x9}
+        durationInFrames={1}
+        fps={60}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CoverB4x3"
+        component={BilibiliCoverB4x3}
+        durationInFrames={1}
+        fps={60}
+        width={1440}
         height={1080}
       />
     </>
